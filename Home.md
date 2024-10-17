@@ -1,3 +1,4 @@
 Welcome to the angular-node wiki!
 
-![スクリーンショット 2024-10-17 13 06 14](https://github.com/user-attachments/assets/ae4cfbea-c5b8-4938-91a4-bc3f7e975043)
+
+<img width="893" alt="スクリーンショット 2024-10-18 0 30 01" src="https://github.com/user-attachments/assets/64a3a259-fe4f-4d48-be04-5bccd8adeace">
